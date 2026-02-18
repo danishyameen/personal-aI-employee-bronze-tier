@@ -1,0 +1,6 @@
+Invoice Number: INV-2026-001
+Amount: PKR 15,000
+Client: ABC Company
+Description: Website development services
+Date: 2026-02-18
+Status: Pending Approval
